@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScanText AI - Premium Image to Text OCR Converter</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script src="https://unpkg.com/tesseract.js@4.0.2/dist/tesseract.min.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <section id="landingPage" class="hero-section">
+            <div class="hero-badge"><i class="fas fa-bolt"></i> v2.0 Premium Upgrade</div>
+            <h1 class="hero-title">Kerjaan Kantor Numpuk Gara-Gara <span class="gradient-text">Ngetik Manual?</span></h1>
+            <p class="hero-desc">
+                Selamatkan jempol lu. Ekstrak teks dari foto dokumen, screenshot nota, atau PDF kerjaan secara otomatis, instan, dan 100% akurat didukung AI Enterprise.
+            </p>
+            
+            <div class="hero-features">
+                <div class="feat-item"><i class="fas fa-check-circle"></i> Auto Translate Indo</div>
+                <div class="feat-item"><i class="fas fa-check-circle"></i> Fitur AI Voice Reader</div>
+                <div class="feat-item"><i class="fas fa-check-circle"></i> Download File .TXT</div>
+            </div>
+
+            <button class="btn-start" id="btnStartApp">
+                MULAI SCAN SEKARANG <i class="fas fa-arrow-right"></i>
+            </button>
+        </section>
+
+        <section id="toolsPage" class="main-workspace hidden">
+            <header class="main-header">
+                <div class="logo"><i class="fas fa-file-alt"></i> Scan<span>Text</span> AI</div>
+                <p class="sub-title">Ekstrak, terjemahkan, dan dengerin teks otomatis dari gambar dokumen kerjaan lu.</p>
+            </header>
+
+            <div class="upload-box" id="dropZone">
+                <input type="file" id="fileInput" accept="image/*" hidden>
+                <div class="upload-content" id="uploadContent">
+                    <i class="fas fa-camera-retro upload-icon"></i>
+                    <p>Upload Foto Dokumen / Nota / Bukti Kerja</p>
+                    <span>Format PNG, JPG, JPEG</span>
+                </div>
+                <img src="" alt="Preview Dokumen" id="imagePreview" class="hidden">
+            </div>
+
+            <button class="btn-scan" id="btnExtract" disabled>
+                <i class="fas fa-brain"></i> Mulai Ekstrak Teks Otomatis
+            </button>
+
+            <div class="loading-wrapper hidden" id="loadingArea">
+                <div class="spinner"></div>
+                <p id="progressText">AI sedang membaca dokumen: 0%</p>
+            </div>
+
+            <div class="result-container hidden" id="resultArea">
+                <div class="result-header">
+                    <h3><i class="fas fa-clipboard-check"></i> Hasil Ekstraksi AI:</h3>
+                    <button class="btn-copy" id="btnCopy"><i class="fas fa-copy"></i> Copy Teks</button>
+                </div>
+                
+                <textarea id="outputBox" rows="8" readonly></textarea>
+
+                <div class="ocr-tools">
+                    <div class="tool-row">
+                        <button class="btn-tool" id="btnTranslate"><i class="fas fa-language"></i> Terjemahkan ke Indo</button>
+                    </div>
+                    <div class="tool-row-split">
+                        <button class="btn-tool btn-voice" id="btnSpeak"><i class="fas fa-volume-up"></i> Dengarkan Suara</button>
+                        <button class="btn-tool btn-file" id="btnDownloadTxt"><i class="fas fa-file-download"></i> Unduh .TXT</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="order-premium-box">
+                <p>Butuh konversi file dokumen besar atau rapihin ratusan PDF berantakan untuk kantor?</p>
+                <a href="https://wa.me/6285757398941?text=Halo%20Admin%20ANUXSTORE,%20saya%20mau%20order%20Jasa%20Scan%20Dokumen%20Bulk" target="_blank" class="btn-wa">
+                    <i class="fab fa-whatsapp"></i> Hubungi Jasa Korporat ANUXSTORE
+                </a>
+            </div>
+        </section>
+
+        <footer>
+            &copy; 2026 ScanText AI Labs. Enterprise Productivity Tools by ANUXSTORE.
+        </footer>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
